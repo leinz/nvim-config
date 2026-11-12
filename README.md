@@ -11,7 +11,7 @@ Then install language tools inside Neovim:
 :Mason
 ```
 
-Install syntax parsers explicitly:
+Install syntax parsers explicitly (requires the `tree-sitter` CLI and a C compiler on `PATH`):
 
 ```vim
 :TSInstall bash go gomod gosum java json lua markdown markdown_inline python rust toml vim vimdoc yaml
