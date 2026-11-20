@@ -23,6 +23,34 @@ You can also run:
 :MasonToolsInstall
 ```
 
+## Update plugins
+
+Automatic update checks are disabled, so updates only happen when you run them.
+
+Update all plugins and write the new versions to `lazy-lock.json`:
+
+```vim
+:Lazy update
+```
+
+To update a single plugin, run `:Lazy`, move the cursor to the plugin, and
+press `u`. Commit `lazy-lock.json` after checking that everything works.
+
+If an update breaks something, revert to the versions in `lazy-lock.json`:
+
+```vim
+:Lazy restore
+```
+
+Update language tools and syntax parsers separately:
+
+```vim
+:MasonToolsUpdate
+:TSUpdate
+```
+
+You can also open `:Mason` and press `U` to update all installed tools.
+
 ## Useful keys
 
 - `<leader>ff`: find files
