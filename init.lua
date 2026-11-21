@@ -1,5 +1,6 @@
 require("config.options")
 require("config.privacy")
+require("config.ai")
 require("config.keymaps")
 require("config.autocmds")
 require("config.lazy")
